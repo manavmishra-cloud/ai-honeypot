@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+
+venv/
+.env
+.pytest_cache/
+
+# never commit captured logs (may include real attacker data if deployed)
+logs/
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
